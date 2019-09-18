@@ -8,7 +8,7 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 ## 1.2.0
 * Features
-  * WebCam view in the dashboard (Issue #2)
+  * Added WebCam view in the dashboard (Issue #2)
   * New widgets for Host metrics (CPU load, CPU Temp, Mem, Disk) added. Can be enabled in the plugin settings (Issue #20)
   * Setting to enable/disable Fan, Octoprint Host System Info and Webcam added to the plugin settings (Issue #15) 
   * An OctoPrint error popup message is displayed if DisplayLayerProgress is not detected. This is hopefully more clear than the previous error message (Issue #22)
