@@ -11,3 +11,6 @@ The DisplaylayerProgress plugin adds a toolbar, sidebar and desktop printer disp
 
 # Layer Offset
 Some slicers start at layer zero (like CURA) and some starts at layer one. You can add an offset to the reported Layer height in the Layer tab of the DisplaylayerProgress plugin settings to suit your slicer.
+
+# Disable Fuzzy Print Time Estimates
+Octoprint defaults to showing "fuzzy print time estimates" and these are displayed by the dashboard (example: Estimated print time: 1 hour). If you prefer the hh:mm:ss format used elsewhere, go to Settings/Appearance and untick "Show fuzzy print time estimates".
