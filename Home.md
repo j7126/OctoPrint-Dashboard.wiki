@@ -1,7 +1,6 @@
 Welcome to the OctoPrint-Dashboard wiki!
 
-Tips&Tricks
-
+[Help](https://github.com/StefanCohen/OctoPrint-Dashboard/wiki/Help)
 
 ***
 
