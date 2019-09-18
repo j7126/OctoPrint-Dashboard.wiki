@@ -6,6 +6,18 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.2.0
+* Features
+  * WebCam view in the dashboard (Issue #2)
+  * New widgets for Host metrics (CPU load, CPU Temp, Mem, Disk) added. Can be enabled in the plugin settings (Issue #20)
+  * Setting to enable/disable Fan, Octoprint Host System Info and Webcam added to the plugin settings (Issue #15) 
+  * An OctoPrint error popup message is displayed if DisplayLayerProgress is not detected. This is hopefully more clear than the previous error message (Issue #22)
+  * The setting in DisplayLayerProgress to format the Average Layer Time string is used instead of a hardcoded format (issue #24)
+  * Layer count uses the Layer Offset from DisplayLayerProgress instead of a hard-coded offset (Issue #16)
+* Bug fixes
+  * Temperature Gauge Maximums settings introduced in 1.1.0 now works as designed (Issue #23)
+
+
 ## 1.1.0
 * Features
   * The link to the DisplayLayerProgress page now opens in a new window.
