@@ -1,8 +1,11 @@
 Welcome to the OctoPrint-Dashboard wiki!
 
+Tips&Tricks
+
+
+***
 
 # Release history:
-
 
 ## 1.1.0
 * Features
