@@ -1,6 +1,8 @@
 # Fan speed, Layer, Height and Average Layer Time is not updating
 The Dashboard depends on another plugin called [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/) to be installed and working in order to get these metrics. The Dashboard will display the following warning message at the bottom if DisplayLayerProgress can't be accessed: 
-> Warning: Can't get stats from DisplayLayerprogress. Is it installed, enabled and on the latest version?
+> Warning: Can't get stats from DisplayLayerProgress. Is it installed, enabled and on the latest version?
+
+When starting a print. It can take some time for the metrics to be calculated and displayed. The Average Layer Time is only displayed after the first five layers has been printed. 
 
 # Average Layer Time formatting.
 The Average Layer Time comes from the DisplayLayerProgress plugin and is by default formatted as "0h:00m:00s". This looks a bit strange compared to the other times that are formatted as "hh:mm:ss". This can however be addressed by a setting in DisplayLayerProgress. Go to OctoPrint Settings/Plugins/DisplayLayerProgress. In the Display Tab, locate the Average layer duration Format field and change it to "{H:02}:{M:02}:{S:02}"
