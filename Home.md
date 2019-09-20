@@ -6,6 +6,14 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.3.0
+* Features
+  * Webcam view Scaling supported. Also adapts to larger screens. (Issue #29)
+  * Webcam flipping Horizontally and Vertically supported. (Issue #28)
+  * Setting to hide the progress gauge completelly (useful on smaller screens) (Issue #27)
+  * Experimental setting to Hide Hotend gauge(s) if target temp == 0. Useful of multi-hotend printers. (#26)
+  * Better formatting for smaller screens. (#31)
+
 ## 1.2.0
 * Features
   * Added WebCam view in the dashboard (Issue #2)
