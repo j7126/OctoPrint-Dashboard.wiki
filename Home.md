@@ -6,6 +6,16 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.4.0
+* Features
+  * Added (Experimental) Fullscreen support in settings (setting adds full-screen icon to the Dasboard tab). The styling will need some work to make sense in fullscreen and I welcome help from somebody who knows CSS better than I do (Issue #38)
+  * Removed leading slash character from image links. It should now be easier to use the Dashboard behind reverse proxies.
+  * Re-added the experimental setting to Hide Hotend gauge(s) if target temp == 0. This should hopefully work as expected now without causing issues for other users. (Issue #26)
+
+## 1.3.1
+* Bug fixes
+  * Removed the experimental setting to Hide Hotend gauge(s) if target temp == 0. (Issue #26) since it was causing problems for several users.
+
 ## 1.3.0
 * Features
   * Webcam view Scaling supported. Also adapts to larger screens. (Issue #29)
