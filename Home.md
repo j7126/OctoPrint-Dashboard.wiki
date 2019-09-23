@@ -6,6 +6,13 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.5.0
+* Features
+  * Polished fullscreen support thanks to PR from GitHub user j7126 (Issue #38)
+  * Support for WebCam Rotation by 90 degrees (Issue #42)
+* Bug fixes
+  * Fixed WebCam scaling in fullscreen mode (Issue #41)
+
 ## 1.4.0
 * Features
   * Added (Experimental) Fullscreen support in settings (setting adds full-screen icon to the Dasboard tab). The styling will need some work to make sense in fullscreen and I welcome help from somebody who knows CSS better than I do (Issue #38)
