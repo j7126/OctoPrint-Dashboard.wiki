@@ -10,8 +10,10 @@ Welcome to the OctoPrint-Dashboard wiki!
 * Features
   * Polished fullscreen support thanks to PR from GitHub user j7126 (Issue #38)
   * Support for WebCam Rotation by 90 degrees (Issue #42)
+  * Added a Help page on the Wiki for Q&A and various config tips: https://github.com/StefanCohen/OctoPrint-Dashboard/wiki/Help
 * Bug fixes
   * Fixed WebCam scaling in fullscreen mode (Issue #41)
+  * Fix for Webcam stream not loading if relative path doesn't begin with slash (Issue #44)
 
 ## 1.4.0
 * Features
