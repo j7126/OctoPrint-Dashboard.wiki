@@ -6,6 +6,10 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.5.1
+* Bug fixes
+  * Fix for compatibility with other plugins that displays the webcam view like WebcamTab, ConsolidateTempControl, TouchUI, etc... 
+
 ## 1.5.0
 * Features
   * Polished fullscreen support thanks to PR from GitHub user j7126 (Issue #38)
