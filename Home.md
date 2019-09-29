@@ -7,7 +7,6 @@ Welcome to the OctoPrint-Dashboard wiki!
 # Release history:
 
 ## 1.6.0
-
 * Features
   * New SVG brogress bar that is consistent with the rest of the Dashboard UI (Issue #45)
   * New Extruded Filament widget that tracks the extrusion commands sent to the printer (Issue #51)
