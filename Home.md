@@ -6,6 +6,10 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.6.1
+* Bug fixes
+  * Fix for broken GCode parser that was introduced in v1.6.0 to support the extruded filament widget. (Issue #53 and #54) 
+
 ## 1.6.0
 * Features
   * New SVG brogress bar that is consistent with the rest of the Dashboard UI (Issue #45)
