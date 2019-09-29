@@ -6,7 +6,7 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
-## 1.5.1
+## 1.6.0
 
 * Features
   * New SVG brogress bar that is consistent with the rest of the Dashboard UI (Issue #45)
