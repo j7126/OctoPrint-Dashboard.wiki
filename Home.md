@@ -7,6 +7,15 @@ Welcome to the OctoPrint-Dashboard wiki!
 # Release history:
 
 ## 1.5.1
+
+* Features
+  * New SVG brogress bar that is consistent with the rest of the Dashboard UI (Issue #45)
+  * New Extruded Filament widget that tracks the extrusion commands sent to the printer (Issue #51)
+  * New Context Menus (right click) on Connection, Progress and File widgets to send commands to connect/disconnect and Cancel/Pause jobs. This is a first step to provide controls to the dashboard without cluttering the view (Issue #4) 
+
+  * Fix for compatibility with other plugins that displays the webcam view like WebcamTab, ConsolidateTempControl, TouchUI, etc... 
+
+## 1.5.1
 * Bug fixes
   * Fix for compatibility with other plugins that displays the webcam view like WebcamTab, ConsolidateTempControl, TouchUI, etc... 
 
