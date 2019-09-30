@@ -6,6 +6,13 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.7.0
+* Features
+  * New setting to use theme colours in fullscreen mode.
+* Bug fixes
+  * New attempt to fix broken GCode parser that was introduced in v1.6.0 to support the extruded filament widget. Symptoms included ignored GCode commands (Issue #53 #54 and #55) 
+
+
 ## 1.6.1
 * Bug fixes
   * Fix for broken GCode parser that was introduced in v1.6.0 to support the extruded filament widget. (Issue #53 and #54) 
