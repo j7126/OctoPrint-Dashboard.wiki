@@ -1,3 +1,5 @@
+# Start in "Kiosk" mode
+It is possible to let the Dashboard tab fill the entire browser window via the URL Parameter "dashboard=full". Example: `http://octopi.local/?dashboard=full`. This is useful when using a browser in "Kiosk" mode to monitor prints.
 
 # Fan speed, Layer, Height and Average Layer Time is not updating
 The Dashboard depends on another plugin called [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/) to be installed and working in order to get these metrics. The Dashboard will display the following warning message at the bottom if DisplayLayerProgress can't be accessed: 
