@@ -6,6 +6,11 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.8.0
+* Features
+  * New Layer duration chart that displays time spent on each printed layer. This feature requires [DisplayLayerProgress](https://github.com/OllisGit/OctoPrint-DisplayLayerProgress) v1.14.0 or later. (Issue #59)
+  * Fullscreen mode option is now available when accessing the page via URL. This makes it possible to use the Dashboard in Kiosk-mode browsers. (Issue #50) 
+
 ## 1.7.0
 * Features
   * New setting to use theme colours in fullscreen mode.
