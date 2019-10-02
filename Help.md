@@ -1,3 +1,19 @@
+
+# For users of Themeify
+
+"fas fa-tachometer-alt" is a suitable icon for Custom Tab-icons
+
+Custom style selectors:
+
+| Selector          | CSS-Rule | 
+|-------------------|----------|
+| .dashboardLarge   | color    |
+| .dashboardSmall   | color    |
+| .dashboardGauge   | stroke   |
+| svg text          | fill     |
+
+
+
 # Start in "Kiosk" mode
 It is possible to let the Dashboard tab fill the entire browser window via the URL Parameter "dashboard=full". Example: `http://octopi.local/?dashboard=full`. This is useful when using a browser in "Kiosk" mode to monitor prints.
 
