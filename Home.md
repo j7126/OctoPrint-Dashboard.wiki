@@ -6,6 +6,17 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.9.0
+* Features
+  * New Widget for displaying last M117 Message sent to printer (Issue #63)
+  * Support for showing system info on Linux (Issue #68)
+  * Better scaling of Layer Duration Chart X axis when layers > 100 (Issue #67)
+  * Updates Fan Speed widget immediately instead of on next layer change (Issue #66)
+* Bug Fixes
+  * Fix for Extruded Filament widget not working when gcode in relative mode or absolute mode with extruder resets on layer change. (Issue #60)
+  * Attempted fix for webcam stream disappearing after a while (Issue #69)  
+
+
 ## 1.8.0
 * Features
   * New Layer duration chart that displays time spent on each printed layer. This feature requires [DisplayLayerProgress](https://github.com/OllisGit/OctoPrint-DisplayLayerProgress) v1.14.0 or later. (Issue #59)
