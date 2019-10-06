@@ -6,6 +6,13 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.10.0
+* Features
+  * New experimental feature: Layer Progress circle and bar gauges. This feature was kindly provided by @j7126 (Issue #8)
+  * New experimental feature: Support for DHT11 and DHT22 temperature/humidity sensor via RPi GPIO pins. This includes a new widget and visibility setting. This can be used to monitor ambient or enclosure temperature. (Issue #57)
+
+ 
+
 ## 1.9.0
 * Features
   * New Widget for displaying last M117 Message sent to printer (Issue #63)
