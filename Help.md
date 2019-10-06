@@ -1,4 +1,9 @@
 
+
+# Temperature Sensors
+
+DHT11 and DHT22 combined temperature and humidity sensors can be connected via GPIO to the RPi. The resulting values can then be displayed using the Sensor Info widget in the Dashboard. This requires two settings: DHT Sensor Pin & DHT Sensor Type (under Advanced). The Adafruit DHT python package is installed by the Dashboard installer so no additional configuration is required. See [this link](http://www.circuitbasics.com/wp-content/uploads/2015/12/How-to-Setup-the-DHT11-on-the-Raspberry-Pi-Three-pin-DHT11-Wiring-Diagram.png) for wiring instructions.
+
 # For users of Themeify
 
 "fas fa-tachometer-alt" is a suitable icon for Custom Tab-icons
