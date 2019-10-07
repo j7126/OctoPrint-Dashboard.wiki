@@ -6,6 +6,10 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.10.1
+* Bug Fixes
+  * Fix for setup failure on non-RPi systems due to introduction of Adafruit DHT module import (Issue #77 - Broken update on PC/x86)
+
 ## 1.10.0
 * Features
   * New experimental feature: Layer Progress circle and bar gauges. This feature was kindly provided by @j7126 (Issue #8)
