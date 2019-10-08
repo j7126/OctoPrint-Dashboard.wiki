@@ -1,4 +1,5 @@
-
+# The Dashboard fails to load with the "dashboardViewModel (missing: gcodeViewModel)" error message.
+You will see this error message in the browser console if you have disabled the Gcode Visualizer in the OctoPrint Settings. The Dashboard depends on this tab to be available in order to function. The solution is to enable the tab again.
 
 # Temperature Sensors
 
