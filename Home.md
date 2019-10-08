@@ -6,6 +6,12 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.10.2
+* Bug Fixes
+  * Fix for layer count not correct in dashboard but in DisplayLayerProgress (Issue #81)
+  * Fix for incorrect dashboard height indicator (Issue #76) 
+  * Font size for long filenames scales down to fit the file name on one line instead of breaking. (Issue #83)
+
 ## 1.10.1
 * Bug Fixes
   * Fix for setup failure on non-RPi systems due to introduction of Adafruit DHT module import (Issue #77 - Broken update on PC/x86)
