@@ -6,6 +6,18 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.11.0
+* Features
+  * A setting to enable coloring of the temp gauges has been added. The temp indicator will be blue below the target temp, green on the target temp and red above. A deviation parameter is used to configure how many degrees below or above the target temp the indicator shall be set to green. (Issue #40)
+  * Two settings has been added for CPU warning threshold (default 70 degrees) and CPU critical threshold (default 85 degrees). The CPU temp indicator will blue by default, orange above the warning threshold and red above the critical threshold. (Issue #40)
+  * A CPU frequency indicator (MHz) has been added to the CPU widget. This will indicate the level of throttling the system applies to the CPU. (mainly useful on RPi) (Issue #40)
+  * Added a check to not load the webcam stream if the webcam view is disabled in the Dashboard settings. (Issue #80)
+  * Removed the context menus for job control and connect/disconnect to printer that was added in 1.6.0. The reason is that they were not useful on tablets and too hard to find. (Issue #93). Replaced by:
+  * Added a setting (disabled by default) to enable Job control widgets for Starting, Pausing/Resuming and Cancelling a job. This is useful for users who use the fullscreen mode on tablets as a printer monitor. (Issue #87)
+  * Removed the experimental support for DHT11/22 sensors added in 1.10.0 and replaced it with an integration to the [Enclosure Plugin](https://plugins.octoprint.org/plugins/enclosure/). All input temperature/humidity sensors configured in Enclosure will be displayed as widgets on the Dashboard if enabled. This will make it possible to integrate all (8+) sensor types supported by Enclosure in the Dashboard. (Issue #92)
+
+* Bug Fixes
+  * Fix for widgets not fitting on the screen in fullscreen mode. (Issue #71)
 ## 1.10.2
 * Bug Fixes
   * Fix for layer count not correct in dashboard but in DisplayLayerProgress (Issue #81)
