@@ -1,6 +1,7 @@
 Welcome to the OctoPrint-Dashboard wiki!
 
 [Help](https://github.com/StefanCohen/OctoPrint-Dashboard/wiki/Help)
+[Install an older version of the plugin](https://github.com/StefanCohen/OctoPrint-Dashboard/wiki/Install-an-older-version-of-the-plugin)
 
 ***
 
