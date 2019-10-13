@@ -27,6 +27,7 @@ Welcome to the OctoPrint-Dashboard wiki!
     * MAX31855
 * Bug Fixes
   * Fix for widgets not fitting on the screen in fullscreen mode. (Issue #71)
+
 ## 1.10.2
 * Bug Fixes
   * Fix for layer count not correct in dashboard but in DisplayLayerProgress (Issue #81)
