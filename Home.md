@@ -9,7 +9,7 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 ## 1.11.1
 * Bug Fixes
-  * Changed the way the full browser button works to support more browsers.
+  * Changed the way the full browser button works to support more browsers (Issue #96)
 
 ## 1.11.0
 * Features
