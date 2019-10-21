@@ -7,6 +7,10 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.11.1
+* Bug Fixes
+  * Changed the way the full browser button works to support more browsers.
+
 ## 1.11.0
 * Features
   * A setting to enable coloring of the temp gauges has been added. The temp indicator will be blue below the target temp, green on the target temp and red above. A deviation parameter is used to configure how many degrees below or above the target temp the indicator shall be set to green. (Issue #40)
