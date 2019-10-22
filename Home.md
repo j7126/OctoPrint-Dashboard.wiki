@@ -8,6 +8,8 @@ Welcome to the OctoPrint-Dashboard wiki!
 # Release history:
 
 ## 1.11.1
+* Features
+  * Marked plugin as compatible with Python 3 (Issue #86)
 * Bug Fixes
   * Changed the way the full browser button works to support more browsers (Issue #96)
 
