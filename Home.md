@@ -7,6 +7,15 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.11.3
+* Bug Fixes
+  * Fixed botched version id in setup.py introduced in 1.11.2 (Issue #129)
+
+## 1.11.2
+* Bug Fixes
+  * Changed DLP total height property from TotalHeightWithExtrusion to TotalHeight (Issue #127)
+  * Merged pull request #108 to fix filenames with non-ascii chars.
+
 ## 1.11.1
 * Features
   * Marked plugin as compatible with Python 3 (Issue #86)
