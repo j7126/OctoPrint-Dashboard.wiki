@@ -45,3 +45,6 @@ Some slicers start at layer zero (like CURA) and some starts at layer one. You c
 
 # Disable Fuzzy Print Time Estimates
 Octoprint defaults to showing "fuzzy print time estimates" and these are displayed by the dashboard (example: Estimated print time: 1 hour). If you prefer the hh:mm:ss format used elsewhere, go to Settings/Appearance and untick "Show fuzzy print time estimates".
+
+# Layer Progress always displays 0% on touch UI
+The GCode Viewer tab is completely disabled in TouchUI when using 'touchscreen mode'; this is to make performance better. The Dashboard depends on the GCode Viewer tab to be able to report layer progress.
