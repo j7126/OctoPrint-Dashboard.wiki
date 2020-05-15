@@ -7,6 +7,13 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.12.0
+* Features
+  * Setting to suppress the DisplayLayerProgress warning messages. (#151)
+  * Added support for BananaPi CPU temp. (#139)
+* Bug Fixes
+  * Fix for changing the temp gauge color to red when above target (#146)
+
 ## 1.11.3
 * Bug Fixes
   * Fixed botched version id in setup.py introduced in 1.11.2 (Issue #129)
