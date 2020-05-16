@@ -7,6 +7,11 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.12.1
+
+* Bug Fixes
+  * Fix botched version numbering in 1.12.0 (#153)
+
 ## 1.12.0
 * Features
   * Setting to suppress the DisplayLayerProgress warning messages. (#151)
