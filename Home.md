@@ -9,7 +9,7 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 ## 1.12.2
 * Features
-  * Added support for Showing RPi CPU temp with Onewire temp sensors. #148
+  * Added support for Showing RPi CPU temp with Onewire temp sensors. (#148)
 
 ## 1.12.1
 
