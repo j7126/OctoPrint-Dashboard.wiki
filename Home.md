@@ -7,6 +7,10 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.13.0
+* Features
+  * Added support for multiple webcams via the multicam plugin and it is now also possible to stop the webcam to save bandwidth (#119) thanks to a patch provided by CynanX. 
+
 ## 1.12.2
 * Features
   * Added support for Showing RPi CPU temp with Onewire temp sensors. (#148)
