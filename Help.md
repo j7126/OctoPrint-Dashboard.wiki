@@ -1,3 +1,7 @@
+# Multiple Webcams
+
+It is possible to switch between multiple webcam streams if the multicam plugin is installed and configured. Each camera is then represented by an icon in the top right corner of the camera feed. There is also an icon in the top right corner of the Dashboard to toggle the camera feed(s) on/off in order to save bandwidth.
+
 # The Dashboard fails to load with the "dashboardViewModel (missing: gcodeViewModel)" error message.
 You will see this error message in the browser console if you have disabled the Gcode Visualizer in the OctoPrint Settings. The Dashboard depends on this tab to be available in order to function. The solution is to enable the tab again.
 
