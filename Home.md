@@ -7,6 +7,18 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.14.0
+* Features
+  * A new label interpolation algorithm and the possibility to scroll the layer graph has been added to make it more useful on large prints. (#73) Contributed by @Willmac16
+  * Experimental support for Command Widgets. It is now possible to configure shell commands where the stdout/stderr result can be displayed in widgets. This makes it possible to extend the Dashboard thru commands and scripts like for example showing SNMP metrics, etc. (#162)
+  * Improved visibility of webcam icons in dark themes (#170)
+  * Granular CSS classnames for improved usability with themes (#172). Contributed by @Klammerson
+  * New Tabbed settings dialog (#175).
+* Bug Fixes
+  * Fixed CSS Typo (#172). Contributed by @Klammerson
+  * Fixed interfering with Multicam plugin settings where the stream order setting was reversed due to a bug in v1.13.0. A problem with the wrong stream button being selected in the Control tab persists as the cause has not yet been identified.
+
+
 ## 1.13.0
 * Features
   * Added support for multiple webcams via the multicam plugin and it is now also possible to stop the webcam to save bandwidth (#119) thanks to a patch provided by CynanX. 
