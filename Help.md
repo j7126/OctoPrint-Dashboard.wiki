@@ -1,3 +1,8 @@
+# DisplayLayerProgress Error message
+
+If the "Warning! Can't get stats from DisplayLayerProgress. Is it installed?" error message is displayed despite the DLP plugin is installed and working, it can be an indicator of a Javascript error on the page. In that case, open the javascript console in your browser and see: 
+
+
 # Multiple Webcams
 
 It is possible to switch between multiple webcam streams if the multicam plugin is installed and configured. Each camera is then represented by an icon in the top right corner of the camera feed. There is also an icon in the top right corner of the Dashboard to toggle the camera feed(s) on/off in order to save bandwidth.
