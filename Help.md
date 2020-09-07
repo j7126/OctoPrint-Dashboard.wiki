@@ -1,6 +1,6 @@
 # DisplayLayerProgress Error message
 
-If the "Warning! Can't get stats from DisplayLayerProgress. Is it installed?" error message is displayed despite the DLP plugin is installed and working, it can be an indicator of a Javascript error on the page. In that case, open the javascript console in your browser and see: 
+If the "Warning! Can't get stats from DisplayLayerProgress. Is it installed?" error message is displayed despite the DLP plugin is installed and working, it can be an indicator of a Javascript error on the page. In that case, open the javascript console in your browser and see: https://github.com/StefanCohen/OctoPrint-Dashboard/wiki/Help#the-dashboard-fails-to-load-with-the-dashboardviewmodel-missing-gcodeviewmodel-error-message
 
 
 # Multiple Webcams
