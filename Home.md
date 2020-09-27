@@ -7,6 +7,11 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.15.0 (yet to be released)
+* Bug Fixes
+  * Fix for CPU temp not showing in python 3. (#191) Contributed by @0xz00n
+  * Fix for non-formatted print height. (#193) Contributed by @OllisGit
+
 ## 1.14.0
 * Features
   * A new label interpolation algorithm and the possibility to scroll the layer graph has been added to make it more useful on large prints. (#73) Contributed by @Willmac16
