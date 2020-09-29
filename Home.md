@@ -16,6 +16,7 @@ Welcome to the OctoPrint-Dashboard wiki!
   * Fix for non-formatted print height. (#193) Contributed by @OllisGit
   * Fix for issues with Command Widgets on python 3
   * Tabbed settings consistent UI and more descriptive tab names
+  * Added setting for removing webcam nonce
 
 ## 1.14.0
 * Features
