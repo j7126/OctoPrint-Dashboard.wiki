@@ -7,11 +7,11 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
-## 1.15.0 (yet to be released)
+## 1.15.0
 * Features
   * Official release of Command Widgets
     * Added Command Widget permissions to prevent unauthorized access
-  * Dashboard now works properly with Themeify
+  * Dashboard now works properly with Themeify #206
 * Bug Fixes
   * Fix for CPU temp not showing in python 3. (#191) Contributed to by @0xz00n
   * Fix for non-formatted print height. (#193) Contributed by @OllisGit
