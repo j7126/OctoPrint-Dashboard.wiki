@@ -11,12 +11,15 @@ Welcome to the OctoPrint-Dashboard wiki!
 * Features
   * Official release of Command Widgets
     * Added Command Widget permissions to prevent unauthorized access
+  * Dashboard now works properly with Themeify
 * Bug Fixes
   * Fix for CPU temp not showing in python 3. (#191) Contributed to by @0xz00n
   * Fix for non-formatted print height. (#193) Contributed by @OllisGit
   * Fix for issues with Command Widgets on python 3
   * Tabbed settings consistent UI and more descriptive tab names
   * Added setting for removing webcam nonce
+  * Fix for compatibility with OctoPrint-Widescreen plugin #182
+  * Layer duration chart now scrolls #73
 
 ## 1.14.0
 * Features
