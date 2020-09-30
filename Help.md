@@ -2,6 +2,17 @@
 
 If the "Warning! Can't get stats from DisplayLayerProgress. Is it installed?" error message is displayed despite the DLP plugin is installed and working, it can be an indicator of a Javascript error on the page. In that case, open the javascript console in your browser and see: [The Dashboard fails to load with the "dashboardViewModel error message.](https://github.com/StefanCohen/OctoPrint-Dashboard/wiki/Help#the-dashboard-fails-to-load-with-the-dashboardviewmodel-missing-gcodeviewmodel-error-message)
 
+# Command Widgets.
+
+Command Widgets allows you to run shell commands, scripts and applications and display the results in the dashboard. This is a versatile method to extend the dashboard. You can configure multiple Command Widgets for different purposes. Each Widget has a selectable icon and a displayname. The stdout output from the configured command will be displayed as the widget value. 
+The commands will be executed by the OctoPrint server every 60 seconds with the privileges of the OctoPrint system user. Make sure to use full paths to each command that is not built into the system shell.
+
+`Echo Hello World #This will return "Hello World" and display that in the widget`
+
+`/opt/vc/bin/vcgencmd measure_volts | tr -d "volt=" #This will return the RPi core voltage`
+
+Note! Make sure that the command returns a text string that fits in the value field. Also make sure that the command actually returns within a reasonable time.
+
 # Multiple Webcams
 
 It is possible to switch between multiple webcam streams if the multicam plugin is installed and configured. Each camera is then represented by an icon in the top right corner of the camera feed. There is also an icon in the top right corner of the Dashboard to toggle the camera feed(s) on/off in order to save bandwidth.
@@ -17,7 +28,7 @@ DHT11 and DHT22 combined temperature and humidity sensors can be connected via G
 
 Dashboard automatically uses colors from Themeify as of 1.15.0
 
-~~"fas fa-tachometer-alt" is a suitable icon for Custom Tab-icons~~
+"fas fa-tachometer-alt" is a suitable icon for Custom Tab-icons if enabled in Themify.
 
 ~~Custom style selectors:~~
 
