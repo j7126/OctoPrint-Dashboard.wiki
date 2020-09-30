@@ -15,16 +15,18 @@ DHT11 and DHT22 combined temperature and humidity sensors can be connected via G
 
 # For users of Themeify
 
-"fas fa-tachometer-alt" is a suitable icon for Custom Tab-icons
+Dashboard automatically uses colors from Themeify as of 1.15.0
 
-Custom style selectors:
+~~"fas fa-tachometer-alt" is a suitable icon for Custom Tab-icons~~
 
-| Selector          | CSS-Rule | 
+~~Custom style selectors:~~
+
+| ~~Selector~~          | ~~CSS-Rule~~ | 
 |-------------------|----------|
-| .dashboardLarge   | color    |
-| .dashboardSmall   | color    |
-| .dashboardGauge   | stroke   |
-| svg text          | fill     |
+| ~~.dashboardLarge~~   | ~~color~~    |
+| ~~.dashboardSmall~~   | ~~color~~    |
+| ~~.dashboardGauge~~   | ~~stroke~~   |
+| ~~svg text~~          | ~~fill~~     |
 
 
 
