@@ -11,6 +11,8 @@ The commands will be executed by the OctoPrint server every 60 seconds with the 
 
 `/opt/vc/bin/vcgencmd measure_volts | tr -d "volt=" #This will return the RPi core voltage`
 
+`snmpwalk -v 1 -One -c public 192.168.0.13 .1.3.6.1.4.1.8072.1.3.2.3.1.2.10.117.112.115.46.115.116.97.116.117.115 | awk -F'"' '{print $2}'`
+
 Note! Make sure that the command returns a text string that fits in the value field. Also make sure that the command actually returns within a reasonable time.
 
 # Multiple Webcams
