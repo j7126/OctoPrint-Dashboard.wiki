@@ -9,7 +9,7 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 ## 1.15.1 (yet to be released)
 * Bug Fixes
-  * Multi-cam issues fixed by creating dashboards own multi-cam implementation 
+  * Multi-cam issues fixed by creating dashboard's own multi-cam implementation 
     * Multi-cam settings can now be found in dashboard settings
     * MultiCam plugin no longer supported
   * Fix issue with floating navbar plugin in dashboard full-screen
