@@ -12,6 +12,7 @@ Welcome to the OctoPrint-Dashboard wiki!
   * Multi-cam issues fixed by creating dashboard's own multi-cam implementation 
     * Multi-cam settings can now be found in dashboard settings
     * MultiCam plugin no longer supported
+  * Added a loading animation when switching between webcams
   * Fix issue with floating navbar plugin in dashboard full-screen
   * Added an option to disable Themeify color support #213
   * Fixed an issue with long file names running out of space #212
