@@ -16,6 +16,7 @@ Welcome to the OctoPrint-Dashboard wiki!
   * Fix issue with floating navbar plugin in dashboard full-screen
   * Added an option to disable Themeify color support #213
   * Fixed an issue with long file names running out of space #212
+  * Fixed an issue with conflicting timers preventing restart #214. Contributed by @cp2004
 
 ## 1.15.0
 * Features
