@@ -7,7 +7,7 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
-## 1.15.1 (yet to be released)
+## 1.15.1
 * Bug Fixes
   * Multi-cam issues fixed by creating dashboard's own multi-cam implementation 
     * Multi-cam settings can now be found in dashboard settings
