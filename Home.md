@@ -7,6 +7,10 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## Next Release
+* Improvements 
+  * Added default webcam option to choose which webcam appears when the page is loaded 
+
 ## 1.15.1
 * Bug Fixes
   * Multi-cam issues fixed by creating dashboard's own multi-cam implementation 
