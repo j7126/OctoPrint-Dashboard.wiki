@@ -12,6 +12,10 @@ Welcome to the OctoPrint-Dashboard wiki!
   * A new more organized settings UI
   * Added default webcam option to choose which webcam appears when the page is loaded 
 
+## 1.15.2
+* Bug Fixes
+  * Fix errors on octoprint 1.3 (issue #224)
+
 ## 1.15.1
 * Bug Fixes
   * Multi-cam issues fixed by creating dashboard's own multi-cam implementation 
