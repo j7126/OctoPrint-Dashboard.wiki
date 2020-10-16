@@ -8,6 +8,9 @@ Welcome to the OctoPrint-Dashboard wiki!
 # Release history:
 
 ## Next Release
+* Features
+  * Renamed old Job gauge to GCode and added print time gauge
+  * Added time until next filament change indicator 
 * Improvements
   * A new more organized settings UI
   * Added default webcam option to choose which webcam appears when the page is loaded 
