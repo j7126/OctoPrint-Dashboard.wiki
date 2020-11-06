@@ -15,6 +15,9 @@ Welcome to the OctoPrint-Dashboard wiki!
   * A new more organized settings UI
   * Added default webcam option to choose which webcam appears when the page is loaded 
   * Centered gauges #229
+  * Fix full-screen layout and sizing #192 #209
+* Bug Fixes
+  * Fix errors when Gcode viewer is disabled 
 
 ## 1.15.2
 * Bug Fixes
