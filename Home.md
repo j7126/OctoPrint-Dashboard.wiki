@@ -7,7 +7,7 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
-## Next Release
+## 1.16.0
 * Features
   * Renamed old Job gauge to GCode and added print time gauge
   * Added time until next filament change indicator 
