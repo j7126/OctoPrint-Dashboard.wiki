@@ -7,6 +7,10 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.16.1
+* Bug Fixes
+  * Fix dashboard breaking because of command widget enabled is undefined
+
 ## 1.16.0
 * Features
   * Renamed old Job gauge to GCode and added print time gauge
