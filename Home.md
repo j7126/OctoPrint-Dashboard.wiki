@@ -7,6 +7,10 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.16.2
+* Bug Fixes
+  * Fix webcam toggle button not showing webcam
+
 ## 1.16.1
 * Bug Fixes
   * Fix dashboard breaking because of command widget enabled is undefined
