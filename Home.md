@@ -7,6 +7,11 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.16.3
+* Bug Fixes
+  * Fix to command widget settings that caused the view model to fail
+
+
 ## 1.16.2
 * Bug Fixes
   * Fix webcam toggle button not showing webcam
