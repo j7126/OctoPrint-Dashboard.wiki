@@ -7,6 +7,20 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.17.0
+* Features
+  * Added percent complete by height progress gauge/bar #245
+  * Added feed-rate indicator #200
+  * Added setpoint details to temperature gauges
+* Bug Fixes
+  * Fixed a bug where the webcam would sometimes flip incorrectly #242
+  * Webcam visibility now follows webcam permission
+  * Improved command widget error handling
+  * Fixed an alignment issue with temperature gauges
+  * Prevent unauthorized access to webcam and command widget arrays
+  * Fixed an issue where using a plugin to change the tab order so that dashboard is not first would sometimes cause full page mode to fail
+  * Fixed compatibility issues with the UI Customizer plugin #243
+
 ## 1.16.3
 * Bug Fixes
   * Fix to command widget settings that caused the view model to fail
