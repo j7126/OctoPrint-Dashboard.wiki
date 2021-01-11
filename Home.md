@@ -14,7 +14,7 @@ Welcome to the OctoPrint-Dashboard wiki!
   * Added setpoint details to temperature gauges
 * Bug Fixes
   * Fixed a bug where the webcam would sometimes flip incorrectly #242
-  * Webcam visibility now follows webcam permission
+  * Webcam visibility now follows webcam permission #235
   * Improved command widget error handling
   * Fixed an alignment issue with temperature gauges
   * Prevent unauthorized access to webcam and command widget arrays
