@@ -7,6 +7,19 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
+## 1.18.0 (yet to be released)
+* Improvements
+  * Disable the webcam stream if the tab is not visible
+  * For ETA, options to choose 12 or 24 hour time and if to display settings #250
+  * Full Browser Window button can now be opened in a new tab #252
+  * Support hls webcams #255
+  * Clearing cached data on print start or end and widget visibility when printing options #177
+* Big Fixes
+  * Fixed a bug with the webcam flip options #242
+  * Fixed an issue where in full-screen the cancel button would not show the confirm dialog #253
+  * Fixed an issue with command widgets on python 2 #259
+  * Fixed a bug where the progress bars would be too big in fullscreen #256
+
 ## 1.17.0
 * Features
   * Added percent complete by height progress gauge/bar #245
