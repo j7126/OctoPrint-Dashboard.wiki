@@ -7,7 +7,7 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 # Release history:
 
-## 1.18.0 (yet to be released)
+## 1.18.0
 * Improvements
   * Disable the webcam stream if the tab is not visible
   * For ETA, options to choose 12 or 24 hour time and if to display settings #250
