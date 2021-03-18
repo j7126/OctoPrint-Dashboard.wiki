@@ -6,6 +6,10 @@ Welcome to the OctoPrint-Dashboard wiki!
 ***
 
 # Release history:
+## 1.18.1
+* Bug Fixes
+  * Fixed an issue where webcam toggle state was not honored after tab change #263
+  * Fixed an issue where webcam stream would initiate even when webcam was disabled #264 & #265
 
 ## 1.18.0
 * Improvements
@@ -14,7 +18,7 @@ Welcome to the OctoPrint-Dashboard wiki!
   * Full Browser Window button can now be opened in a new tab #252
   * Support hls webcams #255
   * Clearing cached data on print start or end and widget visibility when printing options #177
-* Big Fixes
+* Bug Fixes
   * Fixed a bug with the webcam flip options #242
   * Fixed an issue where in full-screen the cancel button would not show the confirm dialog #253
   * Fixed an issue with command widgets on python 2 #259
