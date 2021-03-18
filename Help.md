@@ -17,14 +17,14 @@ Note! Make sure that the command returns a text string that fits in the value fi
 
 # Multiple Webcams
 
-It is possible to switch between multiple webcam streams if the multicam plugin is installed and configured. Each camera is then represented by an icon in the top right corner of the camera feed. There is also an icon in the top right corner of the Dashboard to toggle the camera feed(s) on/off in order to save bandwidth.
+It is possible to switch between multiple webcam streams if the dashboard multicam option is enabled. Each camera is then represented by an icon in the top right corner of the camera feed. There is also an icon in the top right corner of the Dashboard to toggle the camera feed(s) on/off in order to save bandwidth.
 
 # The Dashboard fails to load with the "dashboardViewModel (missing: gcodeViewModel)" error message.
 You will see this error message in the browser console if you have disabled the Gcode Visualizer in the OctoPrint Settings. The Dashboard depends on this tab to be available in order to function. The solution is to enable the tab again.
 
 # Temperature Sensors
 
-DHT11 and DHT22 combined temperature and humidity sensors can be connected via GPIO to the RPi. The resulting values can then be displayed using the Sensor Info widget in the Dashboard. This requires two settings: DHT Sensor Pin & DHT Sensor Type (under Advanced). The Adafruit DHT python package is installed by the Dashboard installer so no additional configuration is required. See [this link](http://www.circuitbasics.com/wp-content/uploads/2015/12/How-to-Setup-the-DHT11-on-the-Raspberry-Pi-Three-pin-DHT11-Wiring-Diagram.png) for wiring instructions.
+Temperature Sensors can be used with dashboard through the Enclosure Plugin. Make sure to enable the `Temp Sensor Info from Enclosure Plugin` option.
 
 # For users of Themeify
 
@@ -44,7 +44,7 @@ Dashboard automatically uses colors from Themeify as of 1.15.0
 
 
 # Start in "Kiosk" mode
-It is possible to let the Dashboard tab fill the entire browser window via the URL Parameter "dashboard=full". Example: `http://octopi.local/?dashboard=full`. This is useful when using a browser in "Kiosk" mode to monitor prints.
+It is possible to let the Dashboard tab fill the entire browser window via the URL Parameter "dashboard=full". Example: `http://octopi.local/?dashboard=full`. This is useful when using a browser in "Kiosk" mode to monitor prints. If you would the webcam was always disabled for this device but still active for others, you can create a new octoprint user without webcam access and log into it for your kiosk device.
 
 # Fan speed, Layer, Height and Average Layer Time is not updating
 The Dashboard depends on another plugin called [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/) to be installed and working in order to get these metrics. The Dashboard will display the following warning message at the bottom if DisplayLayerProgress can't be accessed: 
