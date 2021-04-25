@@ -1,6 +1,6 @@
 OctoPrint-Dashboard currently requires the [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/) plugin to be installed for all features to work correctly. (This requirement may be removed at some point in the future but it is currently necessary for some features to work.)
 
-# Remove DisplayLayerProgress from Toolbar
+### Remove DisplayLayerProgress from Toolbar
 The DisplaylayerProgress plugin adds a toolbar, sidebar and desktop printer display message by default. If you want to disable these and still use the Dashboard, you can simply Change the following settings in the DisplaylayerProgress plugin settings: 
 
 * Show printer display on Desktop
@@ -21,5 +21,5 @@ These metrics depend on DisplayLayerProgress being installed and working. The Da
 
 When starting a print. It can take some time for the metrics to be calculated and displayed. The Average Layer Time is only displayed after the first five layers has been printed. 
 
-# Layer Offset
+### Layer Offset
 Some slicers start at layer zero (like CURA) and some starts at layer one. You can add an offset to the reported Layer height in the Layer tab of the DisplaylayerProgress plugin settings to suit your slicer.
