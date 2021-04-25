@@ -6,6 +6,10 @@ Welcome to the OctoPrint-Dashboard wiki!
 ***
 
 # Release history:
+## 1.18.2
+* Bug Fixes
+  * Fixed a conflict with UI Customizer #268
+
 ## 1.18.1
 * Bug Fixes
   * Fixed an issue where webcam toggle state was not honored after tab change #263
