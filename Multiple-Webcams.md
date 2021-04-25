@@ -1,0 +1,1 @@
+It is possible to switch between multiple webcam streams if the dashboard multicam option is enabled. Each camera is then represented by an icon in the top right corner of the camera feed. There is also an icon in the top right corner of the Dashboard to toggle the camera feed(s) on/off in order to save bandwidth.
