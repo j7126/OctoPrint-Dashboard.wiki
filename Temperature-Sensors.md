@@ -1,0 +1,1 @@
+Temperature Sensors can be used with dashboard through the Enclosure Plugin. Make sure to enable the `Temp Sensor Info from Enclosure Plugin` option.
