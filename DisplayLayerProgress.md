@@ -1,9 +1,17 @@
 OctoPrint-Dashboard currently requires the [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/) plugin to be installed for all features to work correctly. (This requirement may be removed at some point in the future but it is currently necessary for some features to work.)
 
+# Remove DisplayLayerProgress from Toolbar
+The DisplaylayerProgress plugin adds a toolbar, sidebar and desktop printer display message by default. If you want to disable these and still use the Dashboard, you can simply Change the following settings in the DisplaylayerProgress plugin settings: 
+
+* Show printer display on Desktop
+* Show current height in Statusbar
+* Show layer information in Statusbar
+* Navigationbar Message
+
 ### DisplayLayerProgress error message
 > Warning: Can't get stats from DisplayLayerProgress. Is it installed, enabled and on the latest version?
 
-This error message indicates that the dashbaord plugin can't detect or communicate with the DisplayLayerProgress, please ensure that it is installed, enabled and correctly configured for your printer. 
+This error message indicates that the dashbaord plugin can't detect or communicate with the DisplayLayerProgress, please ensure that it is installed, enabled and correctly configured for your printer. If you do not want to use the features that require DLP, you can suppress the warning message in Dashboard Settings -> Other settings.
 
 If the error message is displayed despite the DLP plugin being installed and working, it can be an indicator of a Javascript error on the page. In that case, open the javascript console in your browser and see [this](https://github.com/StefanCohen/OctoPrint-Dashboard/wiki/Help#the-dashboard-fails-to-load-with-the-dashboardviewmodel-missing-gcodeviewmodel-error-message) help page.
 
