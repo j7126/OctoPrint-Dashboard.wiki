@@ -20,3 +20,6 @@ These metrics depend on DisplayLayerProgress being installed and working. The Da
 > Warning: Can't get stats from DisplayLayerProgress. Is it installed, enabled and on the latest version?
 
 When starting a print. It can take some time for the metrics to be calculated and displayed. The Average Layer Time is only displayed after the first five layers has been printed. 
+
+# Layer Offset
+Some slicers start at layer zero (like CURA) and some starts at layer one. You can add an offset to the reported Layer height in the Layer tab of the DisplaylayerProgress plugin settings to suit your slicer.
