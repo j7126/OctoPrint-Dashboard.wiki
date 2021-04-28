@@ -1,3 +1,4 @@
+​
 * [Release history](https://github.com/j7126/OctoPrint-Dashboard/wiki/Release-History)
 * [Install an older version of the plugin](https://github.com/j7126/OctoPrint-Dashboard/wiki/Install-an-older-version-of-the-plugin)
 
@@ -12,3 +13,4 @@
 * [Themeify Plugin](https://github.com/j7126/OctoPrint-Dashboard/wiki/Themeify)
 * [Fuzzy Print Time Estimates](https://github.com/j7126/OctoPrint-Dashboard/wiki/Disable-Fuzzy-Print-Time-Estimates)
 * [Average Layer Time formatting](https://github.com/j7126/OctoPrint-Dashboard/wiki/Average-Layer-Time-formatting)
+​
