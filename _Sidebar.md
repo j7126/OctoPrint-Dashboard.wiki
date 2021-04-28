@@ -1,7 +1,7 @@
 * [Release history](https://github.com/j7126/OctoPrint-Dashboard/wiki/Release-History)
 * [Install an older version of the plugin](https://github.com/j7126/OctoPrint-Dashboard/wiki/Install-an-older-version-of-the-plugin)
 
-
+***
 
 * [DisplayLayerProgress Plugin](https://github.com/j7126/OctoPrint-Dashboard/wiki/DisplayLayerProgress)
 * [Command Widgets](https://github.com/j7126/OctoPrint-Dashboard/wiki/Command-Widgets)
