@@ -9,14 +9,14 @@ Welcome to the OctoPrint-Dashboard wiki!
 
 ***
 
-* [Touch UI](https://github.com/j7126/OctoPrint-Dashboard/wiki/Touch-UI)
 * [DisplayLayerProgress Plugin](https://github.com/j7126/OctoPrint-Dashboard/wiki/DisplayLayerProgress)
-* [Fuzzy Print Time Estimates](https://github.com/j7126/OctoPrint-Dashboard/wiki/Disable-Fuzzy-Print-Time-Estimates)
 * [Command Widgets](https://github.com/j7126/OctoPrint-Dashboard/wiki/Command-Widgets)
-* [Average Layer Time formatting](https://github.com/j7126/OctoPrint-Dashboard/wiki/Average-Layer-Time-formatting)
-* [Themeify](https://github.com/j7126/OctoPrint-Dashboard/wiki/Themeify)
 * [Multiple Webcams](https://github.com/j7126/OctoPrint-Dashboard/wiki/Multiple-Webcams)
 * [Temperature Sensors](https://github.com/j7126/OctoPrint-Dashboard/wiki/Temperature-Sensors)
-* [Full Screen](https://github.com/j7126/OctoPrint-Dashboard/wiki/Start-in-%22Kiosk%22-mode)
+* [Full Screen and Full Page Mode](https://github.com/j7126/OctoPrint-Dashboard/wiki/Start-in-%22Kiosk%22-mode)
+* [Touch UI Plugin](https://github.com/j7126/OctoPrint-Dashboard/wiki/Touch-UI)
+* [Themeify Plugin](https://github.com/j7126/OctoPrint-Dashboard/wiki/Themeify)
+* [Fuzzy Print Time Estimates](https://github.com/j7126/OctoPrint-Dashboard/wiki/Disable-Fuzzy-Print-Time-Estimates)
+* [Average Layer Time formatting](https://github.com/j7126/OctoPrint-Dashboard/wiki/Average-Layer-Time-formatting)
 
 ***
