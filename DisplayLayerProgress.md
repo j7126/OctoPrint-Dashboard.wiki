@@ -13,7 +13,7 @@ The DisplaylayerProgress plugin adds a toolbar, sidebar and desktop printer disp
 
 This error message indicates that the dashbaord plugin can't detect or communicate with the DisplayLayerProgress, please ensure that it is installed, enabled and correctly configured for your printer. If you do not want to use the features that require DLP, you can suppress the warning message in Dashboard Settings -> Other settings.
 
-If the error message is displayed despite the DLP plugin being installed and working, it can be an indicator of a Javascript error on the page. In that case, open the javascript console in your browser and see [this](https://github.com/StefanCohen/OctoPrint-Dashboard/wiki/Help#the-dashboard-fails-to-load-with-the-dashboardviewmodel-missing-gcodeviewmodel-error-message) help page.
+If the error message is displayed despite the DLP plugin being installed and working, it can be an indicator of a Javascript error on the page. In that case, open the javascript console in your browser and include any errors you see there if you open an issue on github. 
 
 ### Fan speed, Layer, Height and Average Layer Time is not updating
 These metrics depend on DisplayLayerProgress being installed and working. The Dashboard will display the following warning message at the bottom if DisplayLayerProgress can't be accessed: 
