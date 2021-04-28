@@ -1,3 +1,6 @@
+<details>
+  <summary>Old help page</summary>
+
 # DisplayLayerProgress Error message
 
 If the "Warning! Can't get stats from DisplayLayerProgress. Is it installed?" error message is displayed despite the DLP plugin is installed and working, it can be an indicator of a Javascript error on the page. In that case, open the javascript console in your browser and see: [The Dashboard fails to load with the "dashboardViewModel error message.](https://github.com/StefanCohen/OctoPrint-Dashboard/wiki/Help#the-dashboard-fails-to-load-with-the-dashboardviewmodel-missing-gcodeviewmodel-error-message)
@@ -71,3 +74,4 @@ Octoprint defaults to showing "fuzzy print time estimates" and these are display
 
 # Layer Progress always displays 0% on touch UI
 The GCode Viewer tab is completely disabled in TouchUI when using 'touchscreen mode'; this is to make performance better. The Dashboard depends on the GCode Viewer tab to be able to report layer progress.
+</details>
