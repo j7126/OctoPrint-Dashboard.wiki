@@ -1,3 +1,29 @@
+## 1.19.0
+* Improvements
+  * DisplayLayerProgress Plugin is no longer required!
+  * The gcode viewer tab is no longer required
+  * Improve css safety #269 
+  * Command Widgets can now be more types of Gauges
+  * Translation #284
+  * Added Slicer Thumbnails support #287 
+
+* Bug Fixes
+  * Fixed feedrate widget appearance
+  * Feedrate widget now works much more reliably
+
+## 1.18.3
+* Improvements
+  * Improved theming support #271
+  * Calculate extruded filament for G2/G3 #280
+  * Include date in ETA #270
+
+* Bug Fixes
+  * Fix webcam issue on older octoprint versions #275
+  * Fix missing widget settings when the "GCODE System Commands" plugin is in use #282
+
+* Misc
+  * Log front-end js errors in octoprint.log, should allow for debugging reported issues easier. 
+
 ## 1.18.2
 * Bug Fixes
   * Fixed a conflict with UI Customizer #268
