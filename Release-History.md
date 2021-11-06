@@ -1,3 +1,7 @@
+## 1.19.2
+* Bug Fixes
+  * Partial fix for #300 
+
 ## 1.19.1
 * Bug Fixes
   * Fix fan speed bug #301 
