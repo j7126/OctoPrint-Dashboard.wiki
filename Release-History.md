@@ -1,3 +1,8 @@
+## 1.19.1
+* Bug Fixes
+  * Fix fan speed bug #301 
+  * Fix total layer number wrong #303 
+
 ## 1.19.0
 * Improvements
   * DisplayLayerProgress Plugin is no longer required!
