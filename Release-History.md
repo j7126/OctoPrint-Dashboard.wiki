@@ -1,3 +1,7 @@
+## 1.19.3
+* Bug Fixes
+  * Fix saving metadata for files in sub-folders #307 
+
 ## 1.19.2
 * Bug Fixes
   * Partial fix for #300 
