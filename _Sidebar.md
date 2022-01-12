@@ -5,7 +5,7 @@
 
 * [DisplayLayerProgress Plugin](https://github.com/j7126/OctoPrint-Dashboard/wiki/DisplayLayerProgress)
 * [Command Widgets](https://github.com/j7126/OctoPrint-Dashboard/wiki/Command-Widgets)
-* [Multiple Webcams](https://github.com/j7126/OctoPrint-Dashboard/wiki/Multiple-Webcams)
+* [Webcam](https://github.com/j7126/OctoPrint-Dashboard/wiki/Multiple-Webcams)
 * [Temperature Sensors](https://github.com/j7126/OctoPrint-Dashboard/wiki/Temperature-Sensors)
 * [Full Screen and Full Page Mode](https://github.com/j7126/OctoPrint-Dashboard/wiki/Full-Screen-and-Full-Page)
 * [Touch UI Plugin](https://github.com/j7126/OctoPrint-Dashboard/wiki/Touch-UI)
