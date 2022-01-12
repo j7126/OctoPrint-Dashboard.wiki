@@ -1,3 +1,14 @@
+## 1.19.6
+* Improvements
+  * Simplify settings page
+
+* Bug Fixes
+  * Fix temperature units for enclosure plugin integration #292 
+  * Add an extra digit of precision to total height #324
+  * Fix for extruded filament widget #309
+  * Fixes for feed-rate indicator #322
+
+
 ## 1.19.5
 * Add back python2 support #313
 
