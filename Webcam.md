@@ -1,1 +1,3 @@
+The webcam can be enabled in settings, and by default will use the webcam url configured in OctoPrint. The webcam is displayed at the bottom of the dashboard page, or at the side in full-screen mode.
+
 It is possible to switch between multiple webcam streams if the dashboard multicam option is enabled. Each camera is then represented by an icon in the top right corner of the camera feed. There is also an icon in the top right corner of the Dashboard to toggle the camera feed(s) on/off in order to save bandwidth.
