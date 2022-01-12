@@ -18,5 +18,6 @@ Welcome to the OctoPrint-Dashboard wiki!
 * [Themeify Plugin](https://github.com/j7126/OctoPrint-Dashboard/wiki/Themeify)
 * [Fuzzy Print Time Estimates](https://github.com/j7126/OctoPrint-Dashboard/wiki/Disable-Fuzzy-Print-Time-Estimates)
 * [Average Layer Time formatting](https://github.com/j7126/OctoPrint-Dashboard/wiki/Average-Layer-Time-formatting)
+* [Translation](https://github.com/j7126/OctoPrint-Dashboard/wiki/Translation)
 
 ***
