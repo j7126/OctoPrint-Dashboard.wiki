@@ -1,3 +1,9 @@
+## 1.19.5
+* Add back python2 support #313
+
+## 1.19.4
+* Updated python version compatibility
+
 ## 1.19.3
 * Bug Fixes
   * Fix saving metadata for files in sub-folders #307 
