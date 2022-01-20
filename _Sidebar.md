@@ -3,7 +3,6 @@
 
 ***
 
-* [DisplayLayerProgress Plugin](https://github.com/j7126/OctoPrint-Dashboard/wiki/DisplayLayerProgress)
 * [Command Widgets](https://github.com/j7126/OctoPrint-Dashboard/wiki/Command-Widgets)
 * [Webcam](https://github.com/j7126/OctoPrint-Dashboard/wiki/Multiple-Webcams)
 * [Temperature Sensors](https://github.com/j7126/OctoPrint-Dashboard/wiki/Temperature-Sensors)
@@ -11,5 +10,4 @@
 * [Touch UI Plugin](https://github.com/j7126/OctoPrint-Dashboard/wiki/Touch-UI)
 * [Themeify Plugin](https://github.com/j7126/OctoPrint-Dashboard/wiki/Themeify)
 * [Fuzzy Print Time Estimates](https://github.com/j7126/OctoPrint-Dashboard/wiki/Disable-Fuzzy-Print-Time-Estimates)
-* [Average Layer Time formatting](https://github.com/j7126/OctoPrint-Dashboard/wiki/Average-Layer-Time-formatting)
 * [Translation](https://github.com/j7126/OctoPrint-Dashboard/wiki/Translation)
