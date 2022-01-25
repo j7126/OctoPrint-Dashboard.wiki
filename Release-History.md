@@ -1,3 +1,6 @@
+## 1.19.7
+* RockChip CPU temp reporting - Fixes #327
+
 ## 1.19.6
 * Improvements
   * Simplify settings page
