@@ -1,3 +1,12 @@
+## 1.19.8
+* Bug Fixes
+  * fix wrapping with disconnected #312 
+  * Format of average Layer time #310 
+  * fix broken command widgets #330 
+  * Report fan speed when changed from printer 
+  * Fixed a settings migration error
+
+
 ## 1.19.7
 * RockChip CPU temp reporting - Fixes #327
 
