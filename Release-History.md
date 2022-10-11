@@ -1,3 +1,6 @@
+## 1.19.9
+* add CPU temp sensor support for Le Potato computer
+
 ## 1.19.8
 * Bug Fixes
   * fix wrapping with disconnected #312 
