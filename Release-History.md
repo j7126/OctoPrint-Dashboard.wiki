@@ -1,3 +1,21 @@
+## 1.19.10
+* Improvements
+  * add failed layer analysis warning
+  * allow any widget to be disabled
+  * add cpu temp support for OrangePI_Zero2 #341 
+  * add cpu temp support for Orange Pi Zero Plus 2 H3 #360
+* Bug Fixes
+  * fixed enclosure temp units #332
+  * fixed divide by zero error #316
+  * fixed spelling mistake #334
+  * ignore malformed movement gcode when processing gcode #318
+  * fixed double layer count when multiple layer indicators are present #319
+  * fixed file decoding issues #321
+  * fixed theme colors sometimes not refreshing
+  * fixed extruded filament not updating #336
+  * fixed long file names overflowing #349
+  * fixed incorrect time to filament change in some cases #347 
+
 ## 1.19.9
 * add CPU temp sensor support for Le Potato computer
 
