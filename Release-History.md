@@ -1,5 +1,5 @@
 ## 1.19.11
-* Compatibility with OctoPrint 1.10.0rc4 #403 OctoPrint/OctoPrint#4988
+* Compatibility with OctoPrint 1.10.0rc4 #403
 * Fix display of temp gague when temp greater than max #399
 * Ui improvements #398
 
