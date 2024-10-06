@@ -1,3 +1,9 @@
+## 1.19.12
+* Support temps in fahrenheit #407 
+* Fix incorrect layer count for prusa slicer #412
+* Added an option to disable/enable gcode analysis mode.
+* Some settings UI improvement
+
 ## 1.19.11
 * Compatibility with OctoPrint 1.10.0rc4 #403
 * Fix display of temp gague when temp greater than max #399
