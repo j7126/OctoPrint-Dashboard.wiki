@@ -1,3 +1,6 @@
+## 1.19.13
+* Compatibility with octoprint 2.0.0
+
 ## 1.19.12
 * Support temps in fahrenheit #407 
 * Fix incorrect layer count for prusa slicer #412
